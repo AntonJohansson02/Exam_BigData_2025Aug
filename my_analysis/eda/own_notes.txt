@@ -1,0 +1,65 @@
+Core Analyses (10 Major Components):
+
+  1. 📊 Data Overview Dashboard
+    - Dataset dimensions, memory usage, data types
+    - Missing values and data quality assessment
+  2. 🎯 Target Variable Deep Analysis
+    - Class distribution with imbalance detection (Ratio: 9.21 - Highly Imbalanced!)
+    - Gini impurity (0.742) and entropy (2.223) metrics
+    - Majority/minority class identification
+  3. 📈 Feature Distributions (106 features)
+    - Statistical summaries (mean, std, skew, kurtosis)
+    - Normality testing (0/106 approximately normal)
+    - Outlier detection (89/106 features have outliers!)
+  4. 🔗 Correlation Analysis
+    - High correlation detection (1,731 highly correlated pairs!)
+    - Mean absolute correlation: 0.437 (moderate)
+    - Multicollinearity warnings
+  5. ⚠️ Outlier Detection (Multi-method)
+    - IQR method, Z-score method, Isolation Forest
+    - Per-feature outlier counts and visualization
+  6. 🎯 Class Separability Analysis
+    - F-scores, Mutual Information, Fisher ratios
+    - Most discriminative features (V5, V6, V38, V54, V17)
+    - Feature ranking by separability
+  7. 📉 Dimensionality Reduction Visualizations
+    - PCA analysis with explained variance
+    - LDA supervised projections
+    - Class separability in reduced dimensions
+  8. ⭐ Feature Importance Assessment
+    - Multi-method importance scoring
+    - Composite importance ranking
+    - Top 20 most important features identified
+  9. 📋 Statistical Summaries
+    - Comprehensive dataset statistics
+    - Feature distribution summaries
+    - Correlation and outlier summaries
+  10. 📝 Automated Report Generation
+    - Comprehensive text report with recommendations
+    - Data quality warnings and actionable insights
+
+  📊 Generated Visualizations (14 plots):
+
+  1. data_overview.png - Dataset properties dashboard
+  2. target_distribution.png - Class distribution analysis
+  3. class_imbalance_analysis.png - Imbalance assessment
+  4. feature_distributions.png - Feature histograms (top 12)
+  5. feature_statistics_summary.png - Statistical distributions
+  6. correlation_matrix.png - Feature correlation heatmap (50x50 subset)
+  7. high_correlation_pairs.png - Highly correlated feature pairs
+  8. outlier_analysis.png - Multi-method outlier detection
+  9. class_separability.png - Separability metrics distributions
+  10. discriminative_features_by_class.png - Box plots by class
+  11. pca_analysis.png - PCA variance and 2D projection
+  12. lda_analysis.png - LDA supervised projection
+  13. feature_importance_analysis.png - Multi-method importance ranking
+
+  🎯 Key Insights from Your Dataset:
+
+  - 📏 Large Dataset: 6,137 samples × 106 features
+  - ⚖️ Highly Imbalanced: 9.21:1 ratio (Class 3: 40.4% vs Class 5: 4.4%)
+  - 🔗 High Correlation: 1,731 highly correlated feature pairs
+  - 📊 Many Outliers: 89/106 features contain outliers
+  - 🎯 Good Separability: Strong discriminative features (F-scores >4000)
+  - 💾 Memory Efficient: Only 5.01 MB
+  

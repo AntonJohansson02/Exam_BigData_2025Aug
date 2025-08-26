@@ -1,0 +1,59 @@
+================================================================================
+COMPREHENSIVE EXPLORATORY DATA ANALYSIS REPORT
+================================================================================
+
+1. DATA OVERVIEW
+----------------------------------------
+Dataset Shape: 6137 samples × 106 features
+Number of Classes: 6
+Memory Usage: 5.01 MB
+Missing Values: 0 (0.00%)
+
+2. TARGET VARIABLE ANALYSIS
+----------------------------------------
+Class Distribution:
+  Class 1: 1524 samples (24.8%)
+  Class 2: 489 samples (8.0%)
+  Class 3: 2477 samples (40.4%)
+  Class 4: 750 samples (12.2%)
+  Class 5: 269 samples (4.4%)
+  Class 6: 628 samples (10.2%)
+Imbalance Ratio: 9.21
+Dataset Balance: Imbalanced
+Gini Impurity: 0.742
+Entropy: 2.223
+
+3. FEATURE ANALYSIS SUMMARY
+----------------------------------------
+Average Feature Mean: 3.268
+Average Feature Std: 1.149
+Average Skewness: 0.162
+Average Kurtosis: -0.119
+Features with Outliers: 89/106
+Approximately Normal Features: 0/106
+
+4. CORRELATION ANALYSIS
+----------------------------------------
+Mean Absolute Correlation: 0.437
+Maximum Correlation: 1.000
+Highly Correlated Feature Pairs: 1731
+
+5. CLASS SEPARABILITY
+----------------------------------------
+Top 5 Most Discriminative Features (by F-score):
+  1. V5: F-score = 44425.628
+  2. V6: F-score = 5212.316
+  3. V38: F-score = 4957.539
+  4. V54: F-score = 4930.584
+  5. V17: F-score = 4876.688
+
+6. DIMENSIONALITY REDUCTION
+----------------------------------------
+PCA Variance Explained (first 5 components): [0.5207213  0.21355721 0.07887887 0.01678859 0.00221574]
+Cumulative Variance (10 components): 0.843
+
+7. RECOMMENDATIONS
+----------------------------------------
+⚠ Class imbalance detected - consider using balanced sampling or cost-sensitive methods
+⚠ Highly correlated features found - consider dimensionality reduction
+⚠ Many features contain outliers - consider robust scaling methods
